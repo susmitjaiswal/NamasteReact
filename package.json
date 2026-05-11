@@ -1,0 +1,19 @@
+{
+  "name": "second_project",
+  "version": "1.0.0",
+  "description": "Second Project",
+  "main": "App.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/susmitjaiswal/NamasteReact.git"
+  },
+  "author": "Susmit Jaiswal",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/susmitjaiswal/NamasteReact/issues"
+  },
+  "homepage": "https://github.com/susmitjaiswal/NamasteReact#readme"
+}
